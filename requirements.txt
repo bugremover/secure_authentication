@@ -1,0 +1,11 @@
+fastapi==0.104.1
+uvicorn==0.24.0
+pydantic==2.4.2
+PyJWT==2.12.1
+bcrypt==4.1.1
+python-multipart==0.0.6
+cryptography==41.0.7
+sqlalchemy>=2.0.23
+psycopg[binary]>=3.1.0
+alembic==1.12.1
+python-dotenv==1.0.0
